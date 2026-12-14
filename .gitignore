@@ -1,0 +1,6 @@
+models/*.onnx
+*.pt
+__pycache__/
+*.py[cod]
+*.mp4
+.venv/

@@ -1,0 +1,5 @@
+opencv-python>=4.9.0
+numpy>=1.26.0
+onnxruntime>=1.17.0
+supervision>=0.20.0
+ultralytics>=8.1.0
